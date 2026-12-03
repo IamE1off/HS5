@@ -1,41 +1,5 @@
-<!doctype html>
-<html>
-  <head>
-    <meta charset="utf8" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,viewport-fit=cover"
-    />
-    <style>
-      :root {
-        color-scheme: light;
-        box-sizing: border-box;
-        padding-top: env(safe-area-inset-top, 0px);
-        padding-bottom: env(safe-area-inset-bottom, 0px);
-      }
-      html {
-        scroll-padding-top: env(safe-area-inset-top, 0px);
-      }
-      body {
-        margin: 0;
-        padding: 0;
-        font:
-          14px -apple-system,
-          BlinkMacSystemFont,
-          sans-serif;
-        background: #fff;
-        color: #000;
-      }
-      img {
-        max-width: 100%;
-      }
-      [hidden]:not([hidden="until-found" i]) {
-        display: none !important;
-      }
-    </style>
-  </head>
-  <body>
-    <title>Hopscotch Phrase Cards</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Hopscotch Phrase Cards</title>
     <meta name="claude:viewport-fit-sides" content="cover" />
     <link
       rel="stylesheet"
@@ -780,7 +744,8 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)
 A new lesson name in CARDS automatically becomes a new lesson button. */
       /*DATA START*/
       const L1 = "Lesson 1",
-        L2 = "Lesson 2";
+        L2 = "Lesson 2",
+        L3 = "Grammar";
       const CARDS = [
         {
           lesson: L1,
@@ -1874,6 +1839,363 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
           col: ["go to work", "work hard", "work in a shop"],
           dict: "work",
         },
+        {
+          lesson: L3,
+          en: "the verb be",
+          uk: "am, is, are: the verb be has three forms in the present simple",
+          ex: "He ___ English.",
+          ans: "is",
+          col: ["I am a student", "he is English", "we are at school"],
+          dict: "be",
+        },
+        {
+          lesson: L3,
+          en: "be: negative",
+          uk: "We add not after am, is or are: I'm not, it isn't, they aren't",
+          ex: "It ___ interesting. It's boring.",
+          ans: "isn't",
+          alt: ["is not"],
+          col: ["I am not at home", "it isn't interesting", "the dogs aren't tired"],
+          dict: "be",
+          say: "be negative",
+        },
+        {
+          lesson: L3,
+          en: "be: questions",
+          uk: "In questions, am, is or are goes before the subject",
+          ex: "___ the taxi here?",
+          ans: "Is",
+          col: ["Am I late?", "Is the taxi here?", "Are the girls back from school?"],
+          dict: "be",
+          say: "be questions",
+        },
+        {
+          lesson: L3,
+          en: "he, she, it + -s",
+          uk: "With he, she and it, the verb ends in -s or -es",
+          ex: "His dad ___ a sports car.",
+          ans: "drives",
+          col: ["he drives a sports car", "she watches programmes", "they play badminton"],
+          dict: "present simple",
+          say: "he, she, it plus s",
+        },
+        {
+          lesson: L3,
+          en: "present simple: negative",
+          uk: "We use don't with I, you, we, they and doesn't with he, she, it",
+          ex: "She ___ eat hamburgers.",
+          ans: "doesn't",
+          alt: ["does not"],
+          col: ["I don't eat hot dogs", "she doesn't eat hamburgers"],
+          dict: "present simple",
+          say: "present simple negative",
+        },
+        {
+          lesson: L3,
+          en: "no -s after does",
+          uk: "After does or doesn't the main verb has no -s",
+          ex: "Does he ___ tennis?",
+          ans: "play",
+          col: ["he doesn't play tennis", "does she watch TV?"],
+          dict: "does",
+          say: "no s after does",
+        },
+        {
+          lesson: L3,
+          en: "present simple: questions",
+          uk: "We put do or does before the subject: Do you play? Does he play?",
+          ex: "___ she play tennis?",
+          ans: "Does",
+          col: ["Do you play tennis?", "Does he play tennis?"],
+          dict: "present simple",
+          say: "present simple questions",
+        },
+        {
+          lesson: L3,
+          en: "short answers",
+          uk: "We answer with do or does, or with don't or doesn't",
+          ex: "Do you play tennis? Yes, I ___.",
+          ans: "do",
+          col: ["Yes, I do.", "No, I don't.", "No, she doesn't."],
+          dict: "short answer",
+        },
+        {
+          lesson: L3,
+          en: "adverbs of frequency",
+          uk: "Words that say how often something happens",
+          ex: "Always, usually, often, sometimes and never are adverbs of ___.",
+          ans: "frequency",
+          col: ["always, usually, often", "sometimes, never", "how often?"],
+          dict: "adverb",
+        },
+        {
+          lesson: L3,
+          en: "adverb after be",
+          uk: "With the verb be, the adverb goes after the verb",
+          ex: "Maria is ___ late.",
+          ans: "always",
+          alt: ["often", "usually", "sometimes", "never", "rarely"],
+          col: ["I'm often hungry", "Maria is always late", "they are never at home"],
+          dict: "adverb",
+          say: "adverb after be",
+        },
+        {
+          lesson: L3,
+          en: "adverb before the verb",
+          uk: "With other verbs, the adverb goes before the verb",
+          ex: "Susie ___ goes to bed before ten.",
+          ans: "usually",
+          alt: ["always", "often", "sometimes", "never", "rarely"],
+          col: ["I sometimes ride a bike", "my parents always help me", "he never eats fish"],
+          dict: "adverb",
+        },
+        {
+          lesson: L3,
+          en: "like doing",
+          uk: "After love, like, prefer and hate we use the -ing form",
+          ex: "I like ___ football.",
+          ans: "playing",
+          alt: ["watching"],
+          col: ["I like playing football", "Tom hates swimming", "she loves dancing"],
+          dict: "like",
+        },
+        {
+          lesson: L3,
+          en: "present continuous or -ing form",
+          uk: "Like + -ing is not present continuous. That needs am, is or are",
+          ex: "I like playing football, but the boys ___ playing now.",
+          ans: "are",
+          col: ["I like playing football", "the boys are playing now"],
+          dict: "present continuous",
+          say: "present continuous or ing form",
+        },
+        {
+          lesson: L3,
+          en: "double the consonant",
+          uk: "One syllable, one vowel, one consonant: double the consonant before -ing",
+          ex: "He likes ___ in the park every morning.",
+          ans: "running",
+          alt: ["jogging"],
+          col: ["shop – shopping", "swim – swimming", "run – running"],
+          dict: "consonant",
+        },
+        {
+          lesson: L3,
+          en: "exceptions with -ing",
+          uk: "box – boxing and travel – travelling are exceptions",
+          ex: "My brother goes ___ every Saturday.",
+          ans: "boxing",
+          col: ["box – boxing", "travel – travelling"],
+          dict: "boxing",
+          say: "exceptions with ing",
+        },
+        {
+          lesson: L3,
+          en: "drop the -e before -ing",
+          uk: "If a verb ends in -e, we leave out the e before -ing",
+          ex: "She loves ___ her bike to school.",
+          ans: "riding",
+          col: ["take – taking", "ride – riding", "drive – driving"],
+          dict: "suffix",
+          say: "drop the e before ing",
+        },
+        {
+          lesson: L3,
+          en: "present simple for routines",
+          uk: "We use it for habits and things we do regularly",
+          ex: "I go to school ___ day.",
+          ans: "every",
+          col: ["every day", "on Mondays", "every year"],
+          dict: "present simple",
+        },
+        {
+          lesson: L3,
+          en: "present continuous for now",
+          uk: "We use it for actions happening at this moment",
+          ex: "They are watching a film ___ now.",
+          ans: "right",
+          col: ["now", "at the moment", "right now"],
+          dict: "present continuous",
+        },
+        {
+          lesson: L3,
+          en: "present continuous",
+          uk: "am, is or are + verb with -ing: I am going, she is playing",
+          ex: "He ___ playing the piano right now.",
+          ans: "is",
+          col: ["I am going to school", "you are watching a film", "she is playing the piano"],
+          dict: "present continuous",
+        },
+        {
+          lesson: L3,
+          en: "present continuous: negative",
+          uk: "We put not after am, is or are: I'm not going, she isn't playing",
+          ex: "I'm ___ going to school at the moment.",
+          ans: "not",
+          col: ["I'm not going", "he isn't playing", "they aren't watching"],
+          dict: "present continuous",
+          say: "present continuous negative",
+        },
+        {
+          lesson: L3,
+          en: "present continuous: questions",
+          uk: "We put am, is or are before the subject: Are you watching a film?",
+          ex: "___ you watching a film now?",
+          ans: "Are",
+          col: ["Am I going?", "Are they watching?", "Is she playing?"],
+          dict: "present continuous",
+          say: "present continuous questions",
+        },
+        {
+          lesson: L3,
+          en: "comparative",
+          uk: "The adjective form we use to compare two things or people",
+          ex: "Peter is ___ than Tom.",
+          ans: "shorter",
+          alt: ["taller", "older", "younger", "smaller", "bigger"],
+          col: ["shorter than", "more expensive", "worse than"],
+          dict: "comparative",
+        },
+        {
+          lesson: L3,
+          en: "adjective + -er than",
+          uk: "Short adjectives, and two-syllable ones ending in -y, take -er",
+          ex: "Betty's garden is ___ than Jane's garden.",
+          ans: "prettier",
+          alt: ["bigger", "smaller", "nicer", "greener", "tidier"],
+          col: ["shorter than", "bigger than", "prettier than"],
+          dict: "comparative",
+          say: "adjective plus er than",
+        },
+        {
+          lesson: L3,
+          en: "bigger and lazier",
+          uk: "big – bigger (double the consonant) and lazy – lazier (y changes to i)",
+          ex: "My brother is ___ than me. He sleeps all day.",
+          ans: "lazier",
+          col: ["big – bigger", "fat – fatter", "lazy – lazier"],
+          dict: "comparative",
+        },
+        {
+          lesson: L3,
+          en: "more + adjective",
+          uk: "Longer adjectives keep their form and take more before them",
+          ex: "Snowboarding is ___ exciting than skating.",
+          ans: "more",
+          col: ["more modern than", "more exciting than", "more expensive than"],
+          dict: "comparative",
+          say: "more plus adjective",
+        },
+        {
+          lesson: L3,
+          en: "better and worse",
+          uk: "Irregular comparatives: good – better, bad – worse",
+          ex: "Apple juice is ___ than mineral water.",
+          ans: "better",
+          alt: ["worse"],
+          col: ["good – better", "bad – worse", "better than"],
+          dict: "better",
+        },
+        {
+          lesson: L3,
+          en: "than",
+          uk: "We put than after the comparative, before the second thing",
+          ex: "New York City is more modern ___ Venice.",
+          ans: "than",
+          col: ["taller than", "more modern than", "worse than"],
+          dict: "than",
+        },
+        {
+          lesson: L3,
+          en: "how much",
+          uk: "We use it to ask the price of things",
+          ex: "Excuse me, how ___ is this pen?",
+          ans: "much",
+          col: ["how much is this pen?", "how much are those books?", "how much is that juice?"],
+          dict: "how much",
+        },
+        {
+          lesson: L3,
+          en: "as tall as",
+          uk: "We use as + adjective + as to say two things are the same",
+          ex: "He is as tall ___ his brother.",
+          ans: "as",
+          col: ["as tall as his brother", "as funny as my cat"],
+          dict: "as",
+        },
+        {
+          lesson: L3,
+          en: "many",
+          uk: "We use it before countable nouns in negative sentences and questions",
+          ex: "There aren't ___ people in this room.",
+          ans: "many",
+          col: ["many people", "many friends", "not many"],
+          dict: "many",
+        },
+        {
+          lesson: L3,
+          en: "much",
+          uk: "We use it before uncountable nouns in negative sentences and questions",
+          ex: "There isn't ___ milk in the fridge.",
+          ans: "much",
+          col: ["much milk", "much butter", "not much"],
+          dict: "much",
+        },
+        {
+          lesson: L3,
+          en: "a lot of",
+          uk: "We use it before countable and uncountable nouns in positive sentences",
+          ex: "There is a lot ___ water in the swimming pool.",
+          ans: "of",
+          col: ["a lot of books", "a lot of water"],
+          dict: "a lot of",
+        },
+        {
+          lesson: L3,
+          en: "countable and uncountable",
+          uk: "Countable nouns can be counted; uncountable nouns cannot",
+          ex: "Milk and water are ___ nouns.",
+          ans: "uncountable",
+          col: ["countable: books", "uncountable: milk", "uncountable: water"],
+          dict: "uncountable",
+        },
+        {
+          lesson: L3,
+          en: "would like",
+          uk: "We use it for wishes and offers. It has one form for all persons",
+          ex: "I ___ like a bottle of lemonade.",
+          ans: "would",
+          col: ["I would like a bottle of lemonade", "I'd like a drink", "Would you like an ice cream?"],
+          dict: "would like",
+        },
+        {
+          lesson: L3,
+          en: "No, thank you",
+          uk: "A polite answer when you do not want something",
+          ex: "Would you like an ice cream? No, ___ you.",
+          ans: "thank",
+          col: ["Yes, please.", "No, thank you.", "Would you like some tea?"],
+          dict: "thank you",
+          say: "no thank you",
+        },
+        {
+          lesson: L3,
+          en: "present continuous for the future",
+          uk: "We use it for plans we have already made",
+          ex: "Are you ___ to London next weekend?",
+          ans: "going",
+          col: ["I'm going to the cinema tonight", "I'm not doing my homework", "are you going to London?"],
+          dict: "present continuous",
+        },
+        {
+          lesson: L3,
+          en: "time words for the future",
+          uk: "Words like tonight, this evening and next weekend show future plans",
+          ex: "Are you going to London next ___?",
+          ans: "weekend",
+          col: ["tonight", "this evening", "next weekend"],
+          dict: "tonight",
+        },
       ];
       const FORKS = [
         {
@@ -1918,6 +2240,10 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
           bad: ["a garage"],
           why: "We wear clothes, shoes, glasses and hats. We don't wear a garage. We keep a car in it.",
         },
+        {lesson: L3, word: "doesn't", ok: ["play", "eat", "like", "work"], bad: ["plays"], why: "After doesn't the main verb has no -s: she doesn't play, he doesn't work."},
+        {lesson: L3, word: "more", ok: ["dangerous", "interesting", "creative", "difficult"], bad: ["big"], why: "Long adjectives take more: more dangerous, more interesting. Short adjectives take -er: bigger."},
+        {lesson: L3, word: "as ... as", ok: ["tall", "big", "punctual", "friendly"], bad: ["taller"], why: "In as ... as we use the basic adjective: as tall as, not as taller as."},
+        {lesson: L3, word: "right now", ok: ["I am studying", "he is cleaning", "she is taking photos"], bad: ["I study"], why: "Right now needs the present continuous: am, is or are + -ing. I study is for routines."},
       ];
       const FIXES = [
         {
@@ -2326,6 +2652,20 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
           fix: ["works"],
           why: "With he, she and it we add -s: works.",
         },
+        {lesson: L3, parts: ["This", "are", "my cousin Sally."], bad: 1, fix: ["is"], why: "This is singular, so we use is."},
+        {lesson: L3, parts: ["Is", "her eyes", "blue?"], bad: 0, fix: ["Are"], why: "Eyes is plural, so the question starts with Are."},
+        {lesson: L3, parts: ["My brother", "don't", "play in a band."], bad: 1, fix: ["doesn't"], why: "With he, she and it we use doesn't."},
+        {lesson: L3, parts: ["Does your mother", "wears", "glasses?"], bad: 1, fix: ["wear"], why: "After does the main verb has no -s: wear."},
+        {lesson: L3, parts: ["Katy", "never is", "late for school."], bad: 1, fix: ["is never"], why: "With be, the adverb goes after the verb: is never."},
+        {lesson: L3, parts: ["Lucy", "does always", "her homework."], bad: 1, fix: ["always does"], why: "With other verbs, the adverb goes before the verb: always does."},
+        {lesson: L3, parts: ["I like", "play", "football."], bad: 1, fix: ["playing"], why: "After like we use the -ing form: playing."},
+        {lesson: L3, parts: ["Right now I", "study", "for my maths test."], bad: 1, fix: ["am studying"], why: "Right now needs the present continuous: am studying."},
+        {lesson: L3, parts: ["Look! That man", "takes", "photos of the town."], bad: 1, fix: ["is taking"], why: "Look! means it is happening now: is taking."},
+        {lesson: L3, parts: ["An elephant is", "more big", "than a tiger."], bad: 1, fix: ["bigger"], why: "Short adjectives take -er: bigger."},
+        {lesson: L3, parts: ["Cleaning the floor is", "more easy", "than washing the dishes."], bad: 1, fix: ["easier"], why: "Adjectives ending in -y change to -ier: easier."},
+        {lesson: L3, parts: ["A tiger isn't as", "taller", "as a giraffe."], bad: 1, fix: ["tall"], why: "In as ... as we use the basic adjective: tall."},
+        {lesson: L3, parts: ["My maths test is", "more bad", "than yours."], bad: 1, fix: ["worse"], why: "Bad is irregular: worse."},
+        {lesson: L3, parts: ["Trev says: I", "like", "to be a pilot."], bad: 1, fix: ["would like"], why: "For a wish we say would like to be."},
       ];
       const SITS = [
         {
@@ -2886,6 +3226,18 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
             "She kills in a hospital.",
           ],
         },
+        {lesson: L3, sit: "You ask about a girl's eyes.", es: "Preguntas por los ojos de una chica.", ok: "Are her eyes blue?", opts: ["Are her eyes blue?", "Is her eyes blue?", "Does her eyes blue?", "Are her eyes be blue?"]},
+        {lesson: L3, sit: "Someone asks if your brother plays football. He plays rugby.", es: "Te preguntan si tu hermano juega al fútbol. Él juega al rugby.", ok: "No, he doesn't, he plays rugby.", opts: ["No, he doesn't, he plays rugby.", "No, he isn't, he plays rugby.", "No, he don't, he plays rugby.", "No, he not does, he plays rugby."]},
+        {lesson: L3, sit: "You say your friend never does her homework.", es: "Dices que tu amiga nunca hace los deberes.", ok: "She never does her homework.", opts: ["She never does her homework.", "She does never her homework.", "She never do her homework.", "She is never does her homework."]},
+        {lesson: L3, sit: "You say your sister is often late.", es: "Dices que tu hermana suele llegar tarde.", ok: "My sister is often late.", opts: ["My sister is often late.", "My sister often is late.", "My sister does often late.", "My sister are often late."]},
+        {lesson: L3, sit: "Your dad is cooking dinner at this moment.", es: "Tu padre está preparando la cena en este momento.", ok: "He is cooking dinner now.", opts: ["He is cooking dinner now.", "He cooks dinner now.", "He cooking dinner now.", "He is cook dinner now."]},
+        {lesson: L3, sit: "You compare an elephant and a lion.", es: "Comparas un elefante y un león.", ok: "An elephant is bigger than a lion.", opts: ["An elephant is bigger than a lion.", "An elephant is more big than a lion.", "An elephant is biggest than a lion.", "An elephant bigger is than a lion."]},
+        {lesson: L3, sit: "You say English is not as hard as maths.", es: "Dices que el inglés no es tan difícil como las matemáticas.", ok: "English is easier than maths.", opts: ["English is easier than maths.", "English is more easy than maths.", "English is easy than maths.", "English is easyer than maths."]},
+        {lesson: L3, sit: "You say a firefighter's job is risky.", es: "Dices que el trabajo de bombero es arriesgado.", ok: "A firefighter's job is more dangerous than many jobs.", opts: ["A firefighter's job is more dangerous than many jobs.", "A firefighter's job is dangerouser than many jobs.", "A firefighter's job is more dangerous that many jobs.", "A firefighter's job is most dangerous than many jobs."]},
+        {lesson: L3, sit: "You compare a tiger and a giraffe. The giraffe is taller.", es: "Comparas un tigre y una jirafa. La jirafa es más alta.", ok: "A tiger isn't as tall as a giraffe.", opts: ["A tiger isn't as tall as a giraffe.", "A tiger isn't as taller as a giraffe.", "A tiger isn't so tall than a giraffe.", "A tiger not is as tall as a giraffe."]},
+        {lesson: L3, sit: "You want a glass of water in a café.", es: "Quieres un vaso de agua en una cafetería.", ok: "I'd like some water, please.", opts: ["I'd like some water, please.", "I like some water, please.", "I would likes some water, please.", "I'm like some water, please."]},
+        {lesson: L3, sit: "You are studying for your maths test at this moment.", es: "Estás estudiando para tu examen de matemáticas en este momento.", ok: "I'm studying for my maths test right now.", opts: ["I'm studying for my maths test right now.", "I study for my maths test right now.", "I studying for my maths test right now.", "I'm study for my maths test right now."]},
+        {lesson: L3, sit: "Someone asks if your mum wears glasses. She doesn't.", es: "Te preguntan si tu madre lleva gafas. Ella no.", ok: "No, she doesn't.", opts: ["No, she doesn't.", "No, she isn't.", "No, she don't.", "No, she not does."]},
       ];
       /* Spanish for FIXES (same order as FIXES) and for SITS from the 15th entry on (the first 14 have es already) */
       const ES_FIX = [
@@ -2947,6 +3299,20 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
         "Los adjetivos no llevan -s.",
         "Decimos in the wild.",
         "Con he, she e it añadimos -s: works.",
+        "This es singular, por eso usamos is.",
+        "Eyes es plural, por eso la pregunta empieza con Are.",
+        "Con he, she e it usamos doesn't.",
+        "Después de does el verbo no lleva -s: wear.",
+        "Con be, el adverbio va después del verbo: is never.",
+        "Con otros verbos, el adverbio va antes del verbo: always does.",
+        "Después de like usamos la forma -ing: playing.",
+        "Right now pide el present continuous: am studying.",
+        "Look! indica que ocurre ahora: is taking.",
+        "Los adjetivos cortos llevan -er: bigger.",
+        "Los adjetivos acabados en -y cambian a -ier: easier.",
+        "En as ... as usamos el adjetivo básico: tall.",
+        "Bad es irregular: worse.",
+        "Para un deseo decimos would like to be.",
       ];
       const ES_SIT = [
         "¿Quién deja limpio el colegio cada tarde?",
@@ -3021,6 +3387,8 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
             "Places and things": ["garage", "phone", "tool", "display case"],
           },
         },
+        {lesson: L3, title: "Sort the phrases into four groups", cats: {"Present simple": ["Brian always helps his mum", "My dad usually drives a big car", "She often takes photos", "I go to school every day"], "Present continuous": ["Right now he is cleaning the windows", "Look! He is taking photos", "Today the mechanic is repairing it", "I am studying for my test"], "Adverbs of frequency": ["always", "often", "sometimes", "never"], "Time words for now": ["right now", "at the moment", "now", "Look!"]}},
+        {lesson: L3, title: "Sort the comparatives into four groups", cats: {"Add -er or -r": ["harder", "nicer", "older", "cleaner"], "Double the letter": ["bigger", "hotter", "fatter", "thinner"], "-y becomes -ier": ["happier", "easier", "lazier", "dirtier"], "More or irregular": ["more dangerous", "more interesting", "better", "worse"]}},
       ];
       /* ES: Spanish translations (en -> es), shown when the meaning language is Spanish.
    A phrase without an entry here shows its English meaning. ES_WHY: fork explanations by key word.
@@ -3143,6 +3511,43 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
         wild: "salvaje",
         "in the wild": "en libertad, en la naturaleza",
         work: "trabajar, trabajo",
+        "the verb be": "el verbo be: am, is, are (ser o estar)",
+        "be: negative": "negativo de be: am not, isn't, aren't",
+        "be: questions": "preguntas con be: Am I...? Is...? Are...?",
+        "he, she, it + -s": "con he, she, it el verbo lleva -s o -es",
+        "present simple: negative": "negativo del present simple: don't, doesn't",
+        "no -s after does": "después de does o doesn't el verbo no lleva -s",
+        "present simple: questions": "preguntas: Do I, you, we, they...? Does he, she, it...?",
+        "short answers": "respuestas cortas: Yes, I do. No, she doesn't.",
+        "adverbs of frequency": "adverbios de frecuencia (cada cuánto ocurre algo)",
+        "adverb after be": "con be, el adverbio va después del verbo",
+        "adverb before the verb": "con otros verbos, el adverbio va antes del verbo",
+        "like doing": "después de love, like, prefer y hate usamos la forma -ing",
+        "present continuous or -ing form": "like + -ing no es el present continuous: este necesita am, is, are",
+        "double the consonant": "se duplica la consonante antes de -ing: shop – shopping",
+        "exceptions with -ing": "excepciones: box – boxing, travel – travelling",
+        "drop the -e before -ing": "si el verbo acaba en -e, se quita la e antes de -ing",
+        "present simple for routines": "se usa para rutinas y hábitos",
+        "present continuous for now": "se usa para acciones que ocurren ahora mismo",
+        "present continuous": "present continuous: am, is, are + verbo con -ing",
+        "present continuous: negative": "negativo: I'm not going, she isn't playing",
+        "present continuous: questions": "preguntas: Am I...? Is he...? Are you...?",
+        "comparative": "la forma del adjetivo para comparar dos cosas o personas",
+        "adjective + -er than": "los adjetivos cortos (y los de dos sílabas en -y) llevan -er",
+        "bigger and lazier": "big – bigger (se duplica la consonante); lazy – lazier (y pasa a i)",
+        "more + adjective": "los adjetivos largos no cambian y llevan more delante",
+        "better and worse": "comparativos irregulares: good – better, bad – worse",
+        "than": "than va después del comparativo y significa «que»",
+        "how much": "se usa para preguntar el precio de las cosas",
+        "as tall as": "as + adjetivo + as: dos cosas son iguales",
+        "many": "se usa con sustantivos contables en frases negativas y preguntas",
+        "much": "se usa con sustantivos incontables en frases negativas y preguntas",
+        "a lot of": "se usa con contables e incontables en frases afirmativas",
+        "countable and uncountable": "los contables se pueden contar; los incontables, no",
+        "would like": "se usa para deseos y ofrecimientos; tiene una sola forma para todas las personas",
+        "No, thank you": "una respuesta educada para rechazar algo",
+        "present continuous for the future": "se usa para planes que ya están organizados",
+        "time words for the future": "palabras como tonight, this evening y next weekend indican planes futuros",
       };
       const ES_WHY = {
         feel: "Decimos feel happy, feel sad, feel scared y feel worried. Punctual describe un hábito (siempre a tiempo), no un sentimiento.",
@@ -3152,10 +3557,15 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
         work: "Decimos work hard, work in a shop, work as a nurse y work with children. No decimos work a photo: una foto se hace (take).",
         take: "Decimos take photos, take a bus, take care of a pet y take a break. No decimos take a work. Decimos go to work o do work.",
         wear: "Decimos wear a uniform, glasses, a hat y shoes. No decimos wear a garage: un coche se guarda en un garaje.",
+        "doesn't": "Después de doesn't el verbo no lleva -s: she doesn't play, he doesn't work.",
+        "more": "Los adjetivos largos llevan more: more dangerous, more interesting. Los cortos llevan -er: bigger.",
+        "as ... as": "En as ... as usamos el adjetivo básico: as tall as, no as taller as.",
+        "right now": "Right now pide el present continuous: am, is o are + -ing. I study es para rutinas.",
       };
       const ES_TITLES = {
         "Sort the phrases into four groups":
           "Clasifica las frases en cuatro grupos",
+        "Sort the comparatives into four groups": "Clasifica los comparativos en cuatro grupos",
       };
       const ES_CATS = {
         Family: "Familia",
@@ -3166,6 +3576,12 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
         Adjectives: "Adjetivos",
         Verbs: "Verbos",
         "Places and things": "Lugares y cosas",
+        "Adverbs of frequency": "Adverbios de frecuencia",
+        "Time words for now": "Palabras de tiempo para ahora",
+        "Add -er or -r": "Añade -er o -r",
+        "Double the letter": "Dobla la letra",
+        "-y becomes -ier": "-y cambia a -ier",
+        "More or irregular": "More o irregular",
       };
       /*DATA END*/
 
@@ -4573,5 +4989,5 @@ A new lesson name in CARDS automatically becomes a new lesson button. */
       load();
       render();
     </script>
-  </body>
-</html>
+
+</body></html>
